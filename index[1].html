@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Engineering Unit Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Engineering Unit Converter</h1>
+
+    <label for="category">Quantity</label>
+    <select id="category"></select>
+
+    <label for="input">Value</label>
+    <div class="row">
+      <input id="input" type="number" value="1" step="any">
+      <select id="from" aria-label="From unit"></select>
+    </div>
+
+    <button id="swap" type="button">⇅ Swap</button>
+
+    <label for="to">Result</label>
+    <div class="row">
+      <output id="result" for="input from to"></output>
+      <select id="to" aria-label="To unit"></select>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
